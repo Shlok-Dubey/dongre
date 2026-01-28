@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f5efe6;
+  color: #3b2f2f;
+}
+
+/* APP */
+.app {
+  width: 100%;
+}
+
+/* HERO SECTION */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* LOGO */
+.logo {
+  width: 230px;
+  margin-bottom: 35px;
+}
+
+/* TAGLINE */
+.tagline {
+  font-family: "Playfair Display", serif;
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  letter-spacing: 0.5px;
+}
+
+/* DESCRIPTION */
+.description {
+  max-width: 700px;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+/* LAUNCHING SOON */
+.launching {
+  padding: 12px 30px;
+  border-radius: 40px;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #c9a24d;
+  box-shadow: 0 6px 15px rgba(201, 162, 77, 0.35);
+}
+
+/* SIGNUP SECTION */
+.signup-section {
+  padding: 90px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* SIGNUP FORM */
+.signup-form {
+  display: flex;
+  gap: 14px;
+}
+
+.signup-form input {
+  padding: 14px;
+  width: 260px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.signup-form button {
+  padding: 14px 26px;
+  background-color: #3b2f2f;
+  border: none;
+  color: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.signup-form button:hover {
+  background-color: #2e2424;
+}
+
+/* FOOTER */
+.footer {
+  padding: 50px 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.socials {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+}
+
+.socials a {
+  text-decoration: none;
+  color: #3b2f2f;
+  font-weight: 500;
+}
+
+.socials a:hover {
+  color: #c9a24d;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .logo {
+    width: 170px;
+  }
+
+  .tagline {
+    font-size: 2.2rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+  }
+
+  .signup-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .signup-form input {
+    width: 100%;
+  }
+}
